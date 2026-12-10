@@ -33,8 +33,6 @@ git clone https://github.com/muchdogesec/cyberthreatexchange
 
 **IMPORTANT**: ArangoDB and Postgres must be running. These are not deployed in the compose file.
 
-If you are not sure what you are doing here, [follow the basic setup steps here](https://community.dogesec.com/t/best-way-to-create-databases-for-obstracts/153/2).
-
 ### Configuration options
 
 Cyber Threat Exchange has various settings that are defined in an `.env` file.
@@ -64,10 +62,6 @@ sudo docker compose up
 The webserver (Django) should now be running on: http://127.0.0.1:8007/
 
 You can access the Swagger UI for the API in a browser at: http://127.0.0.1:8007/api/schema/swagger-ui/
-
-## Support
-
-[Minimal support provided via the dogesec community](https://community.dogesec.com/).
 
 ## License
 
