@@ -143,7 +143,7 @@ simplejson==4.1.1
     # via stix2
 six==1.17.0
     # via python-dateutil
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via django
 stix2==3.0.2
     # via
