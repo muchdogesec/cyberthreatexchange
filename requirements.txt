@@ -107,7 +107,7 @@ pydantic-core==2.46.4
     # via pydantic
 pyjwt==2.13.0
     # via python-arango
-python-arango==8.3.3
+python-arango==8.3.4
     # via
     #   dogesec-commons
     #   stix2arango
